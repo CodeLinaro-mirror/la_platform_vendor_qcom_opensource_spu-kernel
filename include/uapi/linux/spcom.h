@@ -95,7 +95,7 @@ struct spcom_user_create_channel_command {
 	enum spcom_cmd_id cmd_id;
 	char ch_name[SPCOM_CHANNEL_NAME_SIZE];
 #define SPCOM_IS_SHARABLE_SUPPORTED
-	_Bool is_sharable;
+	bool is_sharable;
 } __packed;
 
 /* Command structure between userspace spcomlib and spcom driver, on write() */
@@ -149,7 +149,7 @@ enum spcom_poll_cmd_id {
 
 struct spcom_poll_param {
 	/* input parameters */
-	_Bool wait;
+	bool wait;
 	enum spcom_poll_cmd_id cmd_id;
 	/* output parameter */
 	int retval;
